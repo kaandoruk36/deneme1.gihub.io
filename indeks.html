@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>İstanbul'un Fethi — Tarihî Makale</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <meta name="description" content="İstanbul'un Fethi üzerine detaylı makale — görsel web sitesi tasarımı (kırmızı & beyaz temalı).">
+  <style>
+    :root{
+      --red:#c62828; /* koyu kırmızı */
+      --light-red:#ef5350; /* açık kırmızı */
+      --white:#ffffff;
+      --bg:#fff7f7;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Roboto, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      color:#222;
+      background:linear-gradient(180deg,var(--bg),#fff);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.65;
+    }
+    header{
+      background:linear-gradient(135deg,var(--red),var(--light-red));
+      color:var(--white);
+      padding:4rem 1rem 2rem;
+      clip-path: polygon(0 0,100% 0,100% 82%,0 100%);
+    }
+    .container{max-width:var(--max-width);margin:0 auto;padding:0 1rem}
+    .hero{
+      display:grid;grid-template-columns:1fr 380px;gap:2rem;align-items:center;
+    }
+    .hero h1{font-size:2.4rem;margin:0 0 .6rem;font-weight:900;letter-spacing:0.3px}
+    .hero p.lead{opacity:.95;margin:0;font-weight:300}
+    .flag-card{
+      background:var(--white);
+      color:var(--red);
+      border-radius:18px;padding:1.2rem;box-shadow:0 8px 30px rgba(198,40,40,.12);
+      display:flex;flex-direction:column;align-items:center;justify-content:center;
+      transform:rotate(-2deg);
+    }
+    .flag-card .flag{
+      width:100%;height:200px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+      background:conic-gradient(from 180deg at 50% 50%,var(--white) 0 40%,var(--red) 40% 100%);
+      position:relative;overflow:hidden
+    }
+    /* basit hilal-yildiz şekli */
+    .crescent{position:absolute;left:24%;top:28%;width:60%;height:60%;border-radius:50%;background:var(--white);transform:translateX(-5%)}
+    .star{position:absolute;right:18%;top:30%;width:24%;height:24%;transform:rotate(18deg);font-size:18px;}
+    .star:before{content:'★';color:var(--white);font-size:46px;filter:drop-shadow(0 3px rgba(0,0,0,.08))}
+
+    main{padding:2rem 0 4rem}
+    article{background:var(--white);border-radius:16px;padding:2rem;box-shadow:0 12px 30px rgba(0,0,0,.06)}
+    article h2{color:var(--red);margin-top:0}
+    .meta{font-size:.9rem;color:#7a7a7a;margin-bottom:1rem}
+    .lead-para{font-size:1.05rem}
+
+    /* timeline */
+    .timeline{display:flex;flex-direction:column;gap:1rem;margin-top:1.5rem}
+    .event{display:flex;gap:1rem}
+    .marker{width:44px;min-width:44px;height:44px;border-radius:50%;background:var(--light-red);display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:700;box-shadow:0 6px 18px rgba(198,40,40,.14)}
+    .event .content{flex:1}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .flag-card{order:-1;margin-bottom:1rem}
+    }
+    @media (max-width:520px){
+      .hero h1{font-size:1.6rem}
+      .flag-card .flag{height:150px}
+    }
+
+    /* decorative diagonal ribbon */
+    .ribbon{position:fixed;right:-120px;top:30vh;transform:rotate(20deg);background:linear-gradient(90deg,var(--light-red),var(--red));color:var(--white);padding:8px 56px;font-weight:700;border-radius:6px;box-shadow:0 12px 30px rgba(0,0,0,.12)}
+
+    footer{padding:2rem 0;text-align:center;color:#666}
+    a.btn{display:inline-block;background:var(--red);color:var(--white);padding:.6rem 1rem;border-radius:12px;text-decoration:none;font-weight:700}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="hero">
+        <div>
+          <h1>İstanbul'un Fethi — 29 Mayıs 1453</h1>
+          <p class="lead">Bu sayfa, İstanbul'un Fethi'nin tarihî arka planını, kuşatmayı, önemli olayları ve mirasını uzun ve okunaklı bir makale şeklinde sunar. Tasarım kırmızı-beyaz renk paleti ve şekilli görsel öğelerle desteklenmiştir.</p>
+          <p class="meta">Hazırlayan: <strong>Web Tarihçi</strong> • Yayınlanma: <time datetime="2025-11-16">16 Kasım 2025</time></p>
+        </div>
+        <div class="flag-card" aria-hidden="false">
+          <div style="font-weight:700;margin-bottom:.6rem">Tasarımsal Bayrak</div>
+          <div class="flag">
+            <div class="crescent"></div>
+            <div class="star"></div>
+          </div>
+          <small style="margin-top:.8rem;opacity:.8">Kırmızı & Beyaz tema • GitHub Pages hazır</small>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="ribbon">İnceleme & Okuma</div>
+
+  <main class="container">
+    <article>
+      <h2>Giriş: Tarihi Arka Plan</h2>
+      <p class="lead-para">İstanbul, Bizans İmparatorluğu'nun başkenti olarak yüzyıllar boyunca Doğu ile Batı arasındaki en stratejik noktalardan biri oldu. 15. yüzyıla gelindiğinde, Osmanlı Sultanı II. Mehmet'in (Fatih Sultan Mehmet) genç ve kararlı yönetimi; stratejik hedefler, teknoloji, diplomasi ve yoğun lojistik hazırlıkların birleşimi sayesinde şehri kuşatmaya yönelik büyük bir sefer başlattı. Bu makalede kuşatmanın sebepleri, hazırlık süreci, önemli çatışmalar, şehrin fethi ve sonrasındaki etkiler üzerinde durulacaktır.</p>
+
+      <h2>Kuşatmanın Sebepleri ve Hazırlık</h2>
+      <p>Osmanlı Devleti için Konstantinopolis (İstanbul) yalnızca bir şehir değildi; Boğaz'ın kontrolü, ticaret yolları, sembolik güç ve Doğu ile Batı arasında siyasi üstünlüğün simgesiydi. II. Mehmet, genç yaşına rağmen merkezî otoriteyi güçlendirme, Bizans'ın gerileyen ekonomik ve askeri etkisini sonlandırma ve Akdeniz ile Karadeniz arasındaki deniz yollarını doğrudan kontrol etme amacı taşıyordu.</p>
+      <p>Hazırlıklar yıllarca sürdü: büyük surların yıkımını sağlayacak büyük toplar döküldü; kuşatma filosu inşa edildi; ordunun tedariki, mühendislik ekipleri, tünel kazma ve istihbarat faaliyetleri organize edildi. II. Mehmet aynı zamanda diplomatik izolasyon taktikleri de izledi; Batı'dan gelebilecek yardım yollarını kesmeye çalıştı.</p>
+
+      <h2>Kuşatma Süreci</h2>
+      <p>Kuşatma 6 Nisan 1453'te başladı ve 53 gün sürdü. Osmanlı ordusu karada güçlü bir kuşatma hattı kurarken donanma denizden ablukaya çalıştı. Bizans savunması ise, hem kentin surları hem de içerideki birliklerin direnişiyle dikkat çekti. Farklı tarihlerde ağır bombardımanlar, siperler, mancınıklar ve sur altındaki tünellemeler yaşandı.</p>
+
+      <h3>Topların Rolü</h3>
+      <p>Avrupa kökenli büyük toplar (şahi topları) kuşatmanın dönüm noktalarından biri oldu. Bu toplar, surların bazı bölümlerinde etkili oldu; her ne kadar tek atışta devasa gedikler açmasa da sürekli atışlarla savunmayı yıprattı ve savunma planlarını zorlaştırdı.</p>
+
+      <h3>Deniz Operasyonları</h3>
+      <p>Deniz ablukası ideal olarak kurulamadı — Bizans'ın surlarına yakın geniş liman ve kazık hatları deniz yoluyla yardım gelmesini bir ölçüde zorlaştırdı, fakat Osmanlı donanması tümüyle hâkim olamadı. Bu denge, kuşatmanın karada kazanılmasını gerekli kıldı.</p>
+
+      <h2>29 Mayıs 1453: Şehrin Düşüşü</h2>
+      <p>Geniş taarruzların ve son büyük baskının ardından, 29 Mayıs 1453'te Osmanlı birlikleri surları aştı ve şehir merkezine nüfuz etti. Konstantinos XI Paleologos'un son direnişi ve mücadelesi, son derece sembolik bir an olarak tarihe geçti. Şehrin düşüşü, Orta Çağ'ın sonu ve Yeni Çağ'ın başlangıcı olarak değerlendirilen büyük bir tarihî dönemeç oldu.</p>
+
+      <h2>Fethin Hemen Ardından: Yönetim ve Toplumsal Dönüşüm</h2>
+      <p>Şehrin fethinden sonra II. Mehmet, İstanbul'u yeni Osmanlı başkenti olarak ilan etti ve hem idari hem de kültürel bir canlandırma süreci başlattı. Göçler teşvik edildi; farklı din ve meslek grupları için ayrıcalıklar (örneğin bazı dini özerklikler) sağlandı. Bu politika, şehrin demografik yapısının yeniden şekillenmesinde etkili oldu ve ticaret yollarını canlandırdı.</p>
+
+      <h2>Mimari ve Kültürel Miras</h2>
+      <p>Fetihten sonra İstanbul'da geniş imar hareketleri gerçekleşti. Saraylar, camiler, medreseler ve kamu yapıları inşa edildi; su ve yol altyapısı geliştirildi. Ayasofya'nın camiye çevrilmesi gibi sembolik uygulamalar, yeni hükûmetin şehri dönüştürme iradesini gösteriyordu. Aynı zamanda Bizans'tan kalan eserler korunarak şehrin çok katmanlı mirası kısmen sürdürüldü.</p>
+
+      <h2>Uzun Vadeli Etkiler</h2>
+      <p>İstanbul'un fethi Avrupa ticaret yollarını yeniden şekillendirdi; Akdeniz ve kara rotalarındaki değişimler, Avrupalı güçleri yeni deniz yolları arayışına itti — bu süreç Coğrafi Keşifler Çağı'nı hızlandıran etkenlerden biri olarak görülür. Ayrıca Osmanlı İmparatorluğu'nun güçlenmesi Doğu-Batı dengelerinde yeni bir eksen oluşturdu.</p>
+
+      <div style="margin-top:1.2rem">
+        <h3>Kronolojik Özet (Seçmeler)</h3>
+        <div class="timeline">
+          <div class="event"><div class="marker">1451</div><div class="content"><strong>II. Mehmet'in tahta çıkışı</strong><div>Genç Sultanın Kararlı Hedeflerinin Belirlenmesi</div></div></div>
+          <div class="event"><div class="marker">1452</div><div class="content"><strong>Kuşatma Hazırlıkları</strong><div>Top dökümünden filo inşasına kadar geniş çaplı hazırlıklar.</div></div></div>
+          <div class="event"><div class="marker">6 Nis</div><div class="content"><strong>Kuşatma Başladı</strong><div>6 Nisan 1453'te Osmanlı birlikleri saldırıya geçti.</div></div></div>
+          <div class="event"><div class="marker">29 May</div><div class="content"><strong>İstanbul düştü</strong><div>29 Mayıs 1453'te şehrin ele geçirilmesi.</div></div></div>
+        </div>
+      </div>
+
+      <h2>Kaynaklar ve Daha Fazlası</h2>
+      <p>Bu makale bir genel bakış niteliğindedir; daha derin araştırmalar yapmak isteyenler için akademik makaleler, birincil kaynak çevirileri ve arşiv belgeleri incelenmelidir. Üniversite kütüphaneleri ve dijital tarih arşivleri başlangıç için iyi kaynaklardır.</p>
+
+      <footer style="margin-top:1.5rem">
+        <p style="margin:0">Bu içerik eğitsel amaçlı hazırlanmıştır. Tasarım GitHub Pages'e uygun tek dosyalı bir <code>index.html</code> biçimindedir.</p>
+      </footer>
+    </article>
+
+    <div style="margin-top:1rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap">
+      <a class="btn" href="#" onclick="copyToClipboard()">Makale Metnini Kopyala</a>
+      <small style="color:#777">Hazır dosya: <code>index.html</code> — GitHub Pages ile hemen yayınlanabilir.</small>
+    </div>
+  </main>
+
+  <script>
+    function copyToClipboard(){
+      // sayfa içeriğini kopyala (kısa bir yardımcı)
+      const text = document.querySelector('article').innerText;
+      navigator.clipboard?.writeText(text).then(()=>{
+        alert('Makale içeriği panoya kopyalandı — GitHub repo'nuzda index.html oluşturup yapıştırabilirsiniz.');
+      }, ()=>alert('Kopyalama desteklenmiyor. Lütfen manuel seç & kopyala.'));
+    }
+  </script>
+</body>
+</html>
